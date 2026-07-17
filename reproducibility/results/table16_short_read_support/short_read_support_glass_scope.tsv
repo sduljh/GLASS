@@ -1,0 +1,14 @@
+category	count	percent
+raw_long_read_junctions	1597104	100.00
+glass_retained_junctions	1227225	76.84
+glass_removed_junctions	369879	23.16
+removed_matching_refseq	2329	0.63
+removed_not_matching_refseq	367550	99.37
+removed_matching_gencode	6216	1.68
+removed_not_matching_gencode	363663	98.32
+removed_matching_refseq_or_gencode	6757	1.83
+removed_matching_neither	363122	98.17
+removed_with_short_read_support	4009	1.08
+removed_without_short_read_support	365870	98.92
+retained_with_short_read_support	197048	16.06
+retained_without_short_read_support	1030177	83.94

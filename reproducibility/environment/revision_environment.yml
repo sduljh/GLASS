@@ -1,0 +1,16 @@
+name: glass-revision
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - pysam
+  - pandas
+  - numpy
+  - scipy
+  - scikit-learn
+  - samtools
+  - gffcompare=0.12.6
+  - minimap2>=2.29
+  - pip
+

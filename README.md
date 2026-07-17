@@ -4,6 +4,21 @@
 
 This tool is designed for training and testing a machine learning model with BAM files using a Bipartite Graph Convolutional Network (BipartiteGCN). It allows for the processing of BAM files for testing and optional training with optional validation.
 
+## Benchmark and revision experiments
+
+The analysis scripts, configuration templates, and compact machine-readable
+results used for the manuscript benchmarks and major-revision experiments are
+available in [`reproducibility/`](reproducibility/). The experiment-to-table
+mapping is provided in
+[`reproducibility/docs/EXPERIMENT_INDEX.md`](reproducibility/docs/EXPERIMENT_INDEX.md).
+
+The package covers the original model comparisons and the added 2passtools,
+minisplice, short-read junction support, SQANTI3, removed-set overlap,
+annotation-withholding, single-intron baseline, and annotated-junction-guidance
+analyses. Raw sequencing data and large BAM/GTF intermediates are not
+redistributed; accession and reference-resource information is provided in the
+package configuration files.
+
 ## Prerequisites
 
 Before running this script, you need to follow the step to set up your environment:

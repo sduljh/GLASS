@@ -1,0 +1,4 @@
+evaluation_level	raw_observed	retained_after_GLASS	removed	false_removal_rate_pct
+hidden_introns	917	890	27	2.94
+reads_supporting_hidden_introns	78792	78701	91	0.12
+

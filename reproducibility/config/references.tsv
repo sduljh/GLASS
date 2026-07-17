@@ -1,0 +1,7 @@
+species	use	assembly	annotation	download_page
+Homo_sapiens	primary	GRCh38/hg38	NCBI RefSeq	https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001405.40/
+Mus_musculus	primary	GRCm39/mm39	NCBI RefSeq	https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001635.27/
+Arabidopsis_thaliana	primary	TAIR10	TAIR10/Araport	https://www.arabidopsis.org/
+Homo_sapiens	annotation_robustness	GRCh38/hg38	GENCODE release 50	https://www.gencodegenes.org/human/release_50.html
+Mus_musculus	annotation_robustness	GRCm39/mm39	GENCODE release M39	https://www.gencodegenes.org/mouse/release_M39.html
+

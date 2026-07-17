@@ -1,0 +1,23 @@
+dataset_id	species	platform	role_or_experiment
+SRR25180684	Homo sapiens	PacBio	training
+ERR4706159	Homo sapiens	PacBio	training
+SRR23347361	Homo sapiens	PacBio	training
+DRR228524	Homo sapiens	Oxford Nanopore	training
+ERR9286493	Homo sapiens	Oxford Nanopore	training
+SRR1163657	Homo sapiens	PacBio	validation
+SRR23513619	Homo sapiens	Oxford Nanopore	real-data test; matched short-read analysis
+ERR6053080	Homo sapiens	Oxford Nanopore	real-data test
+SRR20637410	Homo sapiens	Oxford Nanopore	real-data test
+SRR30692516	Homo sapiens	Oxford Nanopore	real-data test
+SRR30786404	Homo sapiens	Oxford Nanopore	real-data test
+SRR26545106	Mus musculus	Oxford Nanopore	real-data test
+SRR17253008	Mus musculus	Oxford Nanopore	real-data test
+SRR30692520	Mus musculus	Oxford Nanopore	real-data test
+SRR28341944	Arabidopsis thaliana	Oxford Nanopore	real-data test
+DRR424742	Arabidopsis thaliana	Oxford Nanopore	real-data test
+ERR15909904	Homo sapiens	PacBio	additional platform robustness
+SRR38881077	Homo sapiens	PacBio	additional platform robustness
+SRR4235527	Homo sapiens	Illumina	matched short-read support for SRR23513619
+SRR22522147	Homo sapiens	PacBio	downsampling
+SRR14286063	Homo sapiens	Oxford Nanopore	downsampling
+

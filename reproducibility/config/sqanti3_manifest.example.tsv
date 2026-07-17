@@ -1,0 +1,4 @@
+sample	species	assembler	condition	input_gtf	reference_gtf	reference_fasta	output_dir
+SRR23513619	human	StringTie2	before	/path/to/raw_stringtie2.gtf	/path/to/hg38.gtf	/path/to/hg38.fa	/path/to/sqanti3
+SRR23513619	human	StringTie2	after	/path/to/glass_stringtie2.gtf	/path/to/hg38.gtf	/path/to/hg38.fa	/path/to/sqanti3
+

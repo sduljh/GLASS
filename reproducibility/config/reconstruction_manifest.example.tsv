@@ -1,0 +1,4 @@
+dataset	input	assembler	mode	bam	ref_fasta	ref_gtf	output_dir	data_type
+SRR23513619	Raw	StringTie2	Free	/path/to/raw.bam	/path/to/hg38.fa	/path/to/hg38.gtf	/path/to/output	nanopore
+SRR23513619	GLASS	StringTie2	Free	/path/to/glass.bam	/path/to/hg38.fa	/path/to/hg38.gtf	/path/to/output	nanopore
+

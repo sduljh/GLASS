@@ -1,0 +1,255 @@
+===== /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/Bambu/AnnotatedJunc/SRR30692516.AnnotatedJunc.Bambu.gffcompare.summary.txt =====
+# gffcompare v0.12.6 | Command line was:
+#/path/to/software/gffcompare-0.12.6.Linux_x86_64/gffcompare -r /path/to/references/Human/hg38.ncbiRefSeq.gtf -o /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/Bambu/AnnotatedJunc/SRR30692516.AnnotatedJunc.Bambu.gffcompare /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/Bambu/AnnotatedJunc/extended_annotations.gtf
+#
+
+#= Summary for dataset: /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/Bambu/AnnotatedJunc/extended_annotations.gtf 
+#     Query mRNAs :   34284 in   16137 loci  (34284 multi-exon transcripts)
+#            (9552 multi-transcript loci, ~2.1 transcripts per locus)
+# Reference mRNAs :  190524 in   58871 loci  (169242 multi-exon)
+# Super-loci w/ reference transcripts:    14309
+#-----------------| Sensitivity | Precision  |
+        Base level:    19.9     |    85.9    |
+        Exon level:    27.4     |    79.0    |
+      Intron level:    28.8     |    94.1    |
+Intron chain level:     8.2     |    40.5    |
+  Transcript level:     7.3     |    40.5    |
+       Locus level:    18.7     |    68.5    |
+
+     Matching intron chains:   13884
+       Matching transcripts:   13884
+              Matching loci:   10985
+
+          Missed exons:  287505/441345	( 65.1%)
+           Novel exons:    7363/150822	(  4.9%)
+        Missed introns:  212263/368396	( 57.6%)
+         Novel introns:    3285/112598	(  2.9%)
+           Missed loci:   44408/58871	( 75.4%)
+            Novel loci:    1373/16137	(  8.5%)
+
+ Total union super-loci across all input datasets: 15682 
+34284 out of 34284 consensus transcripts written in /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/Bambu/AnnotatedJunc/SRR30692516.AnnotatedJunc.Bambu.gffcompare.annotated.gtf (0 discarded as redundant)
+
+===== /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/Bambu/AnnotatedJunc+GLASS/SRR30692516.AnnotatedJunc+GLASS.Bambu.gffcompare.summary.txt =====
+# gffcompare v0.12.6 | Command line was:
+#/path/to/software/gffcompare-0.12.6.Linux_x86_64/gffcompare -r /path/to/references/Human/hg38.ncbiRefSeq.gtf -o /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/Bambu/AnnotatedJunc+GLASS/SRR30692516.AnnotatedJunc+GLASS.Bambu.gffcompare /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/Bambu/AnnotatedJunc+GLASS/extended_annotations.gtf
+#
+
+#= Summary for dataset: /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/Bambu/AnnotatedJunc+GLASS/extended_annotations.gtf 
+#     Query mRNAs :   32202 in   14938 loci  (32202 multi-exon transcripts)
+#            (9022 multi-transcript loci, ~2.2 transcripts per locus)
+# Reference mRNAs :  190524 in   58871 loci  (169242 multi-exon)
+# Super-loci w/ reference transcripts:    13780
+#-----------------| Sensitivity | Precision  |
+        Base level:    19.7     |    88.2    |
+        Exon level:    27.3     |    80.8    |
+      Intron level:    28.7     |    95.8    |
+Intron chain level:     8.0     |    42.3    |
+  Transcript level:     7.1     |    42.3    |
+       Locus level:    18.3     |    72.7    |
+
+     Matching intron chains:   13621
+       Matching transcripts:   13621
+              Matching loci:   10786
+
+          Missed exons:  288561/441345	( 65.4%)
+           Novel exons:    4770/146765	(  3.3%)
+        Missed introns:  213072/368396	( 57.8%)
+         Novel introns:    2126/110396	(  1.9%)
+           Missed loci:   44963/58871	( 76.4%)
+            Novel loci:     760/14938	(  5.1%)
+
+ Total union super-loci across all input datasets: 14540 
+32202 out of 32202 consensus transcripts written in /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/Bambu/AnnotatedJunc+GLASS/SRR30692516.AnnotatedJunc+GLASS.Bambu.gffcompare.annotated.gtf (0 discarded as redundant)
+
+===== /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/IsoQuant/AnnotatedJunc/SRR30692516.AnnotatedJunc.IsoQuant.gffcompare.summary.txt =====
+# gffcompare v0.12.6 | Command line was:
+#/path/to/software/gffcompare-0.12.6.Linux_x86_64/gffcompare -r /path/to/references/Human/hg38.ncbiRefSeq.gtf -o /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/IsoQuant/AnnotatedJunc/SRR30692516.AnnotatedJunc.IsoQuant.gffcompare /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/IsoQuant/AnnotatedJunc/OUT/OUT.transcript_models.gtf
+#
+
+#= Summary for dataset: /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/IsoQuant/AnnotatedJunc/OUT/OUT.transcript_models.gtf 
+#     Query mRNAs :   23076 in   11916 loci  (23076 multi-exon transcripts)
+#            (5940 multi-transcript loci, ~1.9 transcripts per locus)
+# Reference mRNAs :  190524 in   58871 loci  (169242 multi-exon)
+# Super-loci w/ reference transcripts:    11249
+#-----------------| Sensitivity | Precision  |
+        Base level:    18.8     |    85.6    |
+        Exon level:    25.4     |    87.2    |
+      Intron level:    27.0     |    94.5    |
+Intron chain level:     8.6     |    63.3    |
+  Transcript level:     7.7     |    63.3    |
+       Locus level:    16.6     |    82.6    |
+
+     Matching intron chains:   14617
+       Matching transcripts:   14617
+              Matching loci:    9787
+
+          Missed exons:  300980/441345	( 68.2%)
+           Novel exons:    4264/122276	(  3.5%)
+        Missed introns:  224737/368396	( 61.0%)
+         Novel introns:    1627/105105	(  1.5%)
+           Missed loci:   47411/58871	( 80.5%)
+            Novel loci:     458/11916	(  3.8%)
+
+ Total union super-loci across all input datasets: 11707 
+23076 out of 23076 consensus transcripts written in /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/IsoQuant/AnnotatedJunc/SRR30692516.AnnotatedJunc.IsoQuant.gffcompare.annotated.gtf (0 discarded as redundant)
+
+===== /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/IsoQuant/AnnotatedJunc+GLASS/SRR30692516.AnnotatedJunc+GLASS.IsoQuant.gffcompare.summary.txt =====
+# gffcompare v0.12.6 | Command line was:
+#/path/to/software/gffcompare-0.12.6.Linux_x86_64/gffcompare -r /path/to/references/Human/hg38.ncbiRefSeq.gtf -o /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/IsoQuant/AnnotatedJunc+GLASS/SRR30692516.AnnotatedJunc+GLASS.IsoQuant.gffcompare /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/IsoQuant/AnnotatedJunc+GLASS/OUT/OUT.transcript_models.gtf
+#
+
+#= Summary for dataset: /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/IsoQuant/AnnotatedJunc+GLASS/OUT/OUT.transcript_models.gtf 
+#     Query mRNAs :   21952 in   11541 loci  (21952 multi-exon transcripts)
+#            (5634 multi-transcript loci, ~1.9 transcripts per locus)
+# Reference mRNAs :  190524 in   58871 loci  (169242 multi-exon)
+# Super-loci w/ reference transcripts:    11039
+#-----------------| Sensitivity | Precision  |
+        Base level:    18.7     |    86.5    |
+        Exon level:    25.3     |    88.2    |
+      Intron level:    26.9     |    95.4    |
+Intron chain level:     8.5     |    65.9    |
+  Transcript level:     7.6     |    65.9    |
+       Locus level:    16.5     |    84.6    |
+
+     Matching intron chains:   14458
+       Matching transcripts:   14458
+              Matching loci:    9722
+
+          Missed exons:  301654/441345	( 68.3%)
+           Novel exons:    3207/120042	(  2.7%)
+        Missed introns:  225296/368396	( 61.2%)
+         Novel introns:    1242/103801	(  1.2%)
+           Missed loci:   47641/58871	( 80.9%)
+            Novel loci:     314/11541	(  2.7%)
+
+ Total union super-loci across all input datasets: 11353 
+21952 out of 21952 consensus transcripts written in /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/IsoQuant/AnnotatedJunc+GLASS/SRR30692516.AnnotatedJunc+GLASS.IsoQuant.gffcompare.annotated.gtf (0 discarded as redundant)
+
+===== /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/StringTie2/AnnotatedJunc/SRR30692516.AnnotatedJunc.StringTie2.gffcompare.summary.txt =====
+# gffcompare v0.12.6 | Command line was:
+#/path/to/software/gffcompare-0.12.6.Linux_x86_64/gffcompare -r /path/to/references/Human/hg38.ncbiRefSeq.gtf -o /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/StringTie2/AnnotatedJunc/SRR30692516.AnnotatedJunc.StringTie2.gffcompare /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/StringTie2/AnnotatedJunc/SRR30692516.AnnotatedJunc.StringTie2.gtf
+#
+
+#= Summary for dataset: /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/StringTie2/AnnotatedJunc/SRR30692516.AnnotatedJunc.StringTie2.gtf 
+#     Query mRNAs :   73523 in   30116 loci  (61605 multi-exon transcripts)
+#            (12334 multi-transcript loci, ~2.4 transcripts per locus)
+# Reference mRNAs :  190524 in   58871 loci  (169242 multi-exon)
+# Super-loci w/ reference transcripts:    19166
+#-----------------| Sensitivity | Precision  |
+        Base level:    35.7     |    59.9    |
+        Exon level:    38.5     |    75.0    |
+      Intron level:    44.1     |    87.0    |
+Intron chain level:    15.2     |    41.9    |
+  Transcript level:    14.1     |    36.6    |
+       Locus level:    23.7     |    46.5    |
+
+     Matching intron chains:   25784
+       Matching transcripts:   26876
+              Matching loci:   13940
+
+          Missed exons:  217481/441345	( 49.3%)
+           Novel exons:   20385/214330	(  9.5%)
+        Missed introns:  152711/368396	( 41.5%)
+         Novel introns:    6172/186776	(  3.3%)
+           Missed loci:   38865/58871	( 66.0%)
+            Novel loci:    8068/30116	( 26.8%)
+
+ Total union super-loci across all input datasets: 27228 
+73523 out of 73523 consensus transcripts written in /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/StringTie2/AnnotatedJunc/SRR30692516.AnnotatedJunc.StringTie2.gffcompare.annotated.gtf (0 discarded as redundant)
+
+===== /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/StringTie2/AnnotatedJunc+GLASS/SRR30692516.AnnotatedJunc+GLASS.StringTie2.gffcompare.summary.txt =====
+# gffcompare v0.12.6 | Command line was:
+#/path/to/software/gffcompare-0.12.6.Linux_x86_64/gffcompare -r /path/to/references/Human/hg38.ncbiRefSeq.gtf -o /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/StringTie2/AnnotatedJunc+GLASS/SRR30692516.AnnotatedJunc+GLASS.StringTie2.gffcompare /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/StringTie2/AnnotatedJunc+GLASS/SRR30692516.AnnotatedJunc+GLASS.StringTie2.gtf
+#
+
+#= Summary for dataset: /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/StringTie2/AnnotatedJunc+GLASS/SRR30692516.AnnotatedJunc+GLASS.StringTie2.gtf 
+#     Query mRNAs :   68306 in   28027 loci  (57079 multi-exon transcripts)
+#            (11390 multi-transcript loci, ~2.4 transcripts per locus)
+# Reference mRNAs :  190524 in   58871 loci  (169242 multi-exon)
+# Super-loci w/ reference transcripts:    18435
+#-----------------| Sensitivity | Precision  |
+        Base level:    35.1     |    61.7    |
+        Exon level:    38.2     |    77.0    |
+      Intron level:    43.7     |    88.8    |
+Intron chain level:    15.0     |    44.4    |
+  Transcript level:    13.9     |    38.7    |
+       Locus level:    23.3     |    49.1    |
+
+     Matching intron chains:   25326
+       Matching transcripts:   26429
+              Matching loci:   13692
+
+          Missed exons:  220415/441345	( 49.9%)
+           Novel exons:   16130/207009	(  7.8%)
+        Missed introns:  154806/368396	( 42.0%)
+         Novel introns:    4306/181342	(  2.4%)
+           Missed loci:   39707/58871	( 67.4%)
+            Novel loci:    6906/28027	( 24.6%)
+
+ Total union super-loci across all input datasets: 25332 
+68306 out of 68306 consensus transcripts written in /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/StringTie2/AnnotatedJunc+GLASS/SRR30692516.AnnotatedJunc+GLASS.StringTie2.gffcompare.annotated.gtf (0 discarded as redundant)
+
+===== /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/StringTie3/AnnotatedJunc/SRR30692516.AnnotatedJunc.StringTie3.gffcompare.summary.txt =====
+# gffcompare v0.12.6 | Command line was:
+#/path/to/software/gffcompare-0.12.6.Linux_x86_64/gffcompare -r /path/to/references/Human/hg38.ncbiRefSeq.gtf -o /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/StringTie3/AnnotatedJunc/SRR30692516.AnnotatedJunc.StringTie3.gffcompare /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/StringTie3/AnnotatedJunc/SRR30692516.AnnotatedJunc.StringTie3.gtf
+#
+
+#= Summary for dataset: /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/StringTie3/AnnotatedJunc/SRR30692516.AnnotatedJunc.StringTie3.gtf 
+#     Query mRNAs :   56627 in   19462 loci  (55067 multi-exon transcripts)
+#            (11504 multi-transcript loci, ~2.9 transcripts per locus)
+# Reference mRNAs :  190524 in   58871 loci  (169242 multi-exon)
+# Super-loci w/ reference transcripts:    16688
+#-----------------| Sensitivity | Precision  |
+        Base level:    32.3     |    72.6    |
+        Exon level:    38.3     |    81.9    |
+      Intron level:    44.1     |    88.3    |
+Intron chain level:    15.2     |    46.7    |
+  Transcript level:    13.8     |    46.3    |
+       Locus level:    22.7     |    69.0    |
+
+     Matching intron chains:   25743
+       Matching transcripts:   26213
+              Matching loci:   13366
+
+          Missed exons:  222756/441345	( 50.5%)
+           Novel exons:   12838/195023	(  6.6%)
+        Missed introns:  152821/368396	( 41.5%)
+         Novel introns:    5019/184026	(  2.7%)
+           Missed loci:   41552/58871	( 70.6%)
+            Novel loci:    1609/19462	(  8.3%)
+
+ Total union super-loci across all input datasets: 18297 
+56627 out of 56627 consensus transcripts written in /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/StringTie3/AnnotatedJunc/SRR30692516.AnnotatedJunc.StringTie3.gffcompare.annotated.gtf (0 discarded as redundant)
+
+===== /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/StringTie3/AnnotatedJunc+GLASS/SRR30692516.AnnotatedJunc+GLASS.StringTie3.gffcompare.summary.txt =====
+# gffcompare v0.12.6 | Command line was:
+#/path/to/software/gffcompare-0.12.6.Linux_x86_64/gffcompare -r /path/to/references/Human/hg38.ncbiRefSeq.gtf -o /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/StringTie3/AnnotatedJunc+GLASS/SRR30692516.AnnotatedJunc+GLASS.StringTie3.gffcompare /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/StringTie3/AnnotatedJunc+GLASS/SRR30692516.AnnotatedJunc+GLASS.StringTie3.gtf
+#
+
+#= Summary for dataset: /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/StringTie3/AnnotatedJunc+GLASS/SRR30692516.AnnotatedJunc+GLASS.StringTie3.gtf 
+#     Query mRNAs :   52529 in   18146 loci  (51020 multi-exon transcripts)
+#            (10660 multi-transcript loci, ~2.9 transcripts per locus)
+# Reference mRNAs :  190524 in   58871 loci  (169242 multi-exon)
+# Super-loci w/ reference transcripts:    16075
+#-----------------| Sensitivity | Precision  |
+        Base level:    31.8     |    75.4    |
+        Exon level:    38.1     |    83.9    |
+      Intron level:    43.8     |    90.0    |
+Intron chain level:    14.9     |    49.6    |
+  Transcript level:    13.5     |    49.0    |
+       Locus level:    22.3     |    72.6    |
+
+     Matching intron chains:   25282
+       Matching transcripts:   25751
+              Matching loci:   13120
+
+          Missed exons:  225306/441345	( 51.0%)
+           Novel exons:    9584/189260	(  5.1%)
+        Missed introns:  154742/368396	( 42.0%)
+         Novel introns:    3427/179211	(  1.9%)
+           Missed loci:   42249/58871	( 71.8%)
+            Novel loci:    1043/18146	(  5.7%)
+
+ Total union super-loci across all input datasets: 17118 
+52529 out of 52529 consensus transcripts written in /path/to/annotated_junction_guidance/results/SRR30692516/assemblies/StringTie3/AnnotatedJunc+GLASS/SRR30692516.AnnotatedJunc+GLASS.StringTie3.gffcompare.annotated.gtf (0 discarded as redundant)

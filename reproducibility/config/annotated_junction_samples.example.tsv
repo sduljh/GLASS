@@ -1,0 +1,9 @@
+sample_id	species	fastq	ref_fa	ref_gtf	junction_bed	guided_bam	glass_bam	sample_outdir
+SRR23513619	human	/path/to/SRR23513619.fastq	/path/to/hg38.fa	/path/to/hg38.gtf	/path/to/human.junctions.bed	/path/to/SRR23513619.guided.bam	/path/to/SRR23513619.guided.GLASS.bam	/path/to/results/SRR23513619
+ERR6053080	human	/path/to/ERR6053080.fastq	/path/to/hg38.fa	/path/to/hg38.gtf	/path/to/human.junctions.bed	/path/to/ERR6053080.guided.bam	/path/to/ERR6053080.guided.GLASS.bam	/path/to/results/ERR6053080
+SRR30786404	human	/path/to/SRR30786404.fastq	/path/to/hg38.fa	/path/to/hg38.gtf	/path/to/human.junctions.bed	/path/to/SRR30786404.guided.bam	/path/to/SRR30786404.guided.GLASS.bam	/path/to/results/SRR30786404
+SRR30692516	human	/path/to/SRR30692516.fastq	/path/to/hg38.fa	/path/to/hg38.gtf	/path/to/human.junctions.bed	/path/to/SRR30692516.guided.bam	/path/to/SRR30692516.guided.GLASS.bam	/path/to/results/SRR30692516
+SRR20637410	human	/path/to/SRR20637410.fastq	/path/to/hg38.fa	/path/to/hg38.gtf	/path/to/human.junctions.bed	/path/to/SRR20637410.guided.bam	/path/to/SRR20637410.guided.GLASS.bam	/path/to/results/SRR20637410
+SRR26545106	mouse	/path/to/SRR26545106.fastq	/path/to/mm39.fa	/path/to/mm39.gtf	/path/to/mouse.junctions.bed	/path/to/SRR26545106.guided.bam	/path/to/SRR26545106.guided.GLASS.bam	/path/to/results/SRR26545106
+SRR17253008	mouse	/path/to/SRR17253008.fastq	/path/to/mm39.fa	/path/to/mm39.gtf	/path/to/mouse.junctions.bed	/path/to/SRR17253008.guided.bam	/path/to/SRR17253008.guided.GLASS.bam	/path/to/results/SRR17253008
+SRR30692520	mouse	/path/to/SRR30692520.fastq	/path/to/mm39.fa	/path/to/mm39.gtf	/path/to/mouse.junctions.bed	/path/to/SRR30692520.guided.bam	/path/to/SRR30692520.guided.GLASS.bam	/path/to/results/SRR30692520
