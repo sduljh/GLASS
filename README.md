@@ -4,20 +4,16 @@
 
 This tool is designed for training and testing a machine learning model with BAM files using a Bipartite Graph Convolutional Network (BipartiteGCN). It allows for the processing of BAM files for testing and optional training with optional validation.
 
-## Benchmark and revision experiments
+## Benchmarks and reproducibility
 
-The analysis scripts, configuration templates, and compact machine-readable
-results used for the manuscript benchmarks and major-revision experiments are
-available in [`reproducibility/`](reproducibility/). The experiment-to-table
-mapping is provided in
-[`reproducibility/docs/EXPERIMENT_INDEX.md`](reproducibility/docs/EXPERIMENT_INDEX.md).
-
-The package covers the original model comparisons and the added 2passtools,
-minisplice, short-read junction support, SQANTI3, removed-set overlap,
+Benchmark workflows, configuration templates, and compact machine-readable
+results are available in [`reproducibility/`](reproducibility/). The package
+includes model comparisons, 2passtools and minisplice integration, short-read
+junction support, SQANTI3 classification, removed-set overlap,
 annotation-withholding, single-intron baseline, and annotated-junction-guidance
-analyses. Raw sequencing data and large BAM/GTF intermediates are not
-redistributed; accession and reference-resource information is provided in the
-package configuration files.
+analyses. See the
+[`benchmark index`](reproducibility/docs/BENCHMARK_INDEX.md) for the complete
+layout.
 
 ## Prerequisites
 
@@ -45,13 +41,12 @@ You can run this script from the command line using Python. The script processes
 
   Example:  
   ```bash
-  python GLASS.py test_bam_files file1.bam file2.bam
+  python GLASS_code/GLASS.py file1.bam file2.bam
   ```
 
 #### Optional Arguments
 
-- **
-- **`--train_bam_files`** (optional):  
+- **`--train_bam_files`** (optional):
   List of paths to BAM files used for training (default: `None`).
 - **`--train_junction_gtf_file`** (optional):  
   Path to the training junction GTF file (default: `None`).
@@ -67,7 +62,7 @@ You can run this script from the command line using Python. The script processes
 ### Example Command
 
 ```bash
-python GLASS.py test_bam_files test1.bam test2.bam --train_bam_files train1.bam train2.bam --train_junction_gtf_file train.gtf --val_bam_file val.bam --val_junction_gtf_file val.gtf --train_device cuda --test_device cuda
+python GLASS_code/GLASS.py test1.bam test2.bam --train_bam_files train1.bam train2.bam --train_junction_gtf_file train.gtf --val_bam_file val.bam --val_junction_gtf_file val.gtf --train_device cuda --test_device cuda
 ```
 
 This will train and test the model using the specified files and devices.

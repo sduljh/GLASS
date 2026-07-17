@@ -1,9 +1,9 @@
 # Provenance and packaging notes
 
-The public package was assembled from the GLASS analysis archive used for the
-major revision. Scientific result files were copied without changing numerical
-values. Public workflow wrappers were cleaned only to remove site-specific paths,
-credentials, private host transfer code, and one-off debugging commands.
+The package consolidates the code and compact outputs used to benchmark GLASS.
+Scientific result files were copied without changing numerical values. Portable
+workflow wrappers exclude site-specific paths, credentials, private transfer
+code, and one-off debugging commands.
 
 The following large files are intentionally excluded:
 
@@ -17,6 +17,5 @@ The following large files are intentionally excluded:
 The internal cluster used absolute `/storage/...` paths. Public manifests use
 placeholders so that users can reproduce the workflows on another filesystem.
 Historical scripts under `legacy_experiments/` are retained as provenance and may
-still contain old local defaults; use the parameterized revision workflows for new
-runs.
-
+still contain old local defaults; use the parameterized workflows under
+`benchmark_workflows/` for new runs.

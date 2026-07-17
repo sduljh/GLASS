@@ -1,6 +1,6 @@
 # Software and execution notes
 
-Versions explicitly reported or retained in the revision archive include:
+Versions used by the packaged benchmark workflows include:
 
 | Software | Version or requirement | Use |
 |---|---|---|
@@ -20,5 +20,4 @@ and pysam dependencies described by the parent repository. External tools are no
 vendored here and retain their own licenses.
 
 The historical scripts predate this packaging pass and may use older defaults.
-For a new run, prefer the parameterized files under `revision_experiments/`.
-
+For a new run, prefer the parameterized files under `benchmark_workflows/`.

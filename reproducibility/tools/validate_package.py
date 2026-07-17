@@ -12,14 +12,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 REQUIRED = (
     "README.md",
-    "docs/EXPERIMENT_INDEX.md",
-    "revision_experiments/table16_short_read_support/short_read_support_glass_scope.py",
-    "revision_experiments/table17_sqanti3/run_sqanti3_array.sbatch",
-    "revision_experiments/tables18_19_removed_set_overlap/overlap_removed_reads_junctions.py",
-    "revision_experiments/table20_annotation_withholding/annotation_withholding_stress_test.py",
-    "revision_experiments/table21_annotated_junction_guidance/submit_pipeline.sh",
-    "results/table17_sqanti3/sqanti3_table17.tsv",
-    "results/table21_annotated_junction_guidance/table21_reported_metrics.tsv",
+    "docs/BENCHMARK_INDEX.md",
+    "benchmark_workflows/short_read_support/short_read_support_glass_scope.py",
+    "benchmark_workflows/sqanti3/run_sqanti3.sh",
+    "benchmark_workflows/removed_set_overlap/overlap_removed_reads_junctions.py",
+    "benchmark_workflows/annotation_withholding/annotation_withholding_stress_test.py",
+    "benchmark_workflows/annotated_junction_guidance/run_pipeline.sh",
+    "results/sqanti3/sqanti3_structural_classification.tsv",
+    "results/annotated_junction_guidance/annotated_junction_guidance_metrics.tsv",
 )
 SECRET_PATTERNS = (
     re.compile(r"BEGIN (?:RSA |OPENSSH )?PRIVATE KEY"),
@@ -46,7 +46,7 @@ def main() -> None:
         except SyntaxError as exc:
             errors.append(f"Python syntax error in {path.relative_to(ROOT)}: {exc}")
 
-    text_suffixes = {".py", ".sh", ".sbatch", ".md", ".tsv", ".csv", ".R", ".yml"}
+    text_suffixes = {".py", ".sh", ".md", ".tsv", ".csv", ".R", ".yml"}
     for path in ROOT.rglob("*"):
         if not path.is_file() or path.suffix not in text_suffixes:
             continue
@@ -56,34 +56,38 @@ def main() -> None:
                 errors.append(f"sensitive pattern {pattern.pattern!r} in {path.relative_to(ROOT)}")
 
     expected_rows = {
-        ROOT / "results/table17_sqanti3/sqanti3_table17.tsv": 30,
-        ROOT / "results/tables18_19_overlap/removed_set_pairwise_overlap.tsv": 160,
-        ROOT / "results/table20_annotation_withholding/table20_reported_summary.tsv": 2,
-        ROOT / "results/table21_annotated_junction_guidance/table21_reported_metrics.tsv": 64,
+        ROOT / "results/sqanti3/sqanti3_structural_classification.tsv": 30,
+        ROOT / "results/removed_set_overlap/removed_set_pairwise_overlap.tsv": 160,
+        ROOT / "results/annotation_withholding/annotation_withholding_summary.tsv": 2,
+        ROOT / "results/annotated_junction_guidance/annotated_junction_guidance_metrics.tsv": 64,
     }
     for path, expected in expected_rows.items():
         if path.is_file() and tsv_rows(path) != expected:
             errors.append(f"unexpected row count in {path.relative_to(ROOT)}")
 
-    table17 = ROOT / "results/table17_sqanti3/sqanti3_table17.tsv"
-    if table17.is_file():
-        with table17.open(newline="", encoding="utf-8") as handle:
+    sqanti3 = ROOT / "results/sqanti3/sqanti3_structural_classification.tsv"
+    if sqanti3.is_file():
+        with sqanti3.open(newline="", encoding="utf-8") as handle:
             first = next(csv.DictReader(handle, delimiter="\t"))
         expected = {"total_before": "91446", "NNC_before": "22334", "NNC_after": "20334"}
         if any(first.get(key) != value for key, value in expected.items()):
-            errors.append("Table 17 sentinel values do not match the final SQANTI3 table")
+            errors.append("SQANTI3 sentinel values do not match the packaged result")
 
-    revision_root = ROOT / "revision_experiments"
-    for path in revision_root.rglob("*"):
+    benchmark_root = ROOT / "benchmark_workflows"
+    for path in benchmark_root.rglob("*"):
         if not path.is_file() or path.suffix not in text_suffixes:
             continue
         text = path.read_text(encoding="utf-8", errors="replace")
         if "/storage/lijiahao" in text or "/home/lijiahao" in text:
             errors.append(f"site-specific path remains in {path.relative_to(ROOT)}")
 
-    for directory in revision_root.iterdir():
+    for directory in benchmark_root.iterdir():
         if directory.is_dir() and not (directory / "README.md").is_file():
             errors.append(f"missing experiment README: {directory.relative_to(ROOT)}")
+
+    scheduler_files = list(ROOT.rglob("*.sbatch"))
+    if scheduler_files:
+        errors.append("scheduler-specific .sbatch files are present")
 
     if errors:
         print("VALIDATION FAILED")

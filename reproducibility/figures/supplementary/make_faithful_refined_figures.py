@@ -253,7 +253,7 @@ def plot_metric_bar_grid_stacked_assemblers(script_name, output_name, missing_as
     lookup = base.data_lookup(rows)
 
     # One figure, all data retained. The assembler dimension is stacked
-    # vertically so the manuscript can use four readable metric columns rather
+    # vertically so the figure can use four readable metric columns rather
     # than twelve very small columns.
     n_rows = len(samples) * len(base.ASSEMBLERS)
     fig_h = max(9.8, 0.31 * n_rows + 1.75)
