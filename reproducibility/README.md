@@ -24,7 +24,8 @@ the correspondingly named `results/` directories.
 Raw SRA reads and large assembler outputs are not duplicated here. Public SRA
 accessions and reference-resource links are listed in `config/`; the
 study-generated Trans-NanoSim reads, source-isoform truth and aligned BAM are
-deposited separately in Zenodo. Each workflow
+available as assets of the public
+[`v1.0.0` release](https://github.com/sduljh/GLASS/releases/tag/v1.0.0). Each workflow
 accepts paths through command-line arguments, manifests, or environment variables.
 Shell entry points can be run directly or wrapped by any scheduler or workflow
 engine.

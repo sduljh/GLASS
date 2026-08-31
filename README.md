@@ -20,6 +20,12 @@ The software is licensed under the MIT License. Study-generated data and compact
 benchmark results are licensed under CC BY 4.0; see
 [`DATA_LICENSE.txt`](DATA_LICENSE.txt).
 
+The study-generated Trans-NanoSim benchmark dataset, truth/alignment materials,
+and compact machine-readable results are publicly available as assets of the
+[`v1.0.0` release](https://github.com/sduljh/GLASS/releases/tag/v1.0.0).
+The two multi-gigabyte files are provided as byte-exact parts; the release also
+contains a reassembly script, a part manifest, and SHA-256 checksums.
+
 ## Prerequisites
 
 Before running this script, you need to follow the step to set up your environment:
