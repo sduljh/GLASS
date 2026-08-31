@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use GLASS, please cite the associated article and archived release."
+title: "GLASS: A Graph Learning Algorithm for Screening Splice-Aware Alignments of Long-Read RNA-seq data"
+type: software
+version: "1.0.0"
+date-released: 2026-08-31
+repository-code: "https://github.com/sduljh/GLASS"
+license: MIT
+authors:
+  - family-names: Li
+    given-names: Jiahao
+    orcid: "https://orcid.org/0009-0003-8850-7833"
+    affiliation: Shandong University
+  - family-names: Tan
+    given-names: Zeming
+    affiliation: Shandong University
+  - family-names: Li
+    given-names: Guojun
+    orcid: "https://orcid.org/0000-0003-1581-5897"
+    affiliation: Shandong University
+  - family-names: Yu
+    given-names: Ting
+    orcid: "https://orcid.org/0000-0002-0073-9644"
+    affiliation: Shandong University

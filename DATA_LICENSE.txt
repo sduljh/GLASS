@@ -1,0 +1,8 @@
+GLASS study-generated data and machine-readable benchmark results are licensed
+under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+License: https://creativecommons.org/licenses/by/4.0/
+
+Please cite the associated GLASS manuscript and Zenodo record when reusing these
+materials. Software and workflow source code in this repository remain licensed
+under the MIT License in LICENSE.txt.

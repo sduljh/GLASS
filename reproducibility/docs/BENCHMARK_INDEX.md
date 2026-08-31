@@ -23,6 +23,9 @@ result files.
 | Removed read and junction overlap | `benchmark_workflows/removed_set_overlap/` | `results/removed_set_overlap/` |
 | Annotation-withholding stress test | `benchmark_workflows/annotation_withholding/` | `results/annotation_withholding/` |
 | Annotated-junction guidance | `benchmark_workflows/annotated_junction_guidance/` | `results/annotated_junction_guidance/` |
+| Matched-budget single-intron validation | `benchmark_workflows/matched_single_intron/` | `results/matched_single_intron/` |
+| Intron-count-matched multi-intron validation | `benchmark_workflows/matched_multi_intron/` | `results/matched_multi_intron/` |
+| Ten-dataset, three-assembler ablation | `benchmark_workflows/assembly_ablation/` | `results/assembly_ablation_all10/` |
 
 ## Shared reconstruction metrics
 

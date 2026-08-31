@@ -1,0 +1,21 @@
+{
+  "title": "GLASS: A Graph Learning Algorithm for Screening Splice-Aware Alignments of Long-Read RNA-seq data",
+  "upload_type": "software",
+  "description": "Source code, trained models, portable benchmark workflows, and compact machine-readable results for GLASS.",
+  "creators": [
+    {"name": "Li, Jiahao", "orcid": "0009-0003-8850-7833", "affiliation": "Shandong University"},
+    {"name": "Tan, Zeming", "affiliation": "Shandong University"},
+    {"name": "Li, Guojun", "orcid": "0000-0003-1581-5897", "affiliation": "Shandong University"},
+    {"name": "Yu, Ting", "orcid": "0000-0002-0073-9644", "affiliation": "Shandong University"}
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "keywords": [
+    "long-read RNA-seq",
+    "splice-aware alignment",
+    "graph learning",
+    "transcript reconstruction",
+    "GLASS"
+  ]
+}

@@ -1,6 +1,6 @@
 dataset_id	species	platform	role_or_experiment
 SRR25180684	Homo sapiens	PacBio	training
-ERR4706159	Homo sapiens	PacBio	training
+ERR4706159	Homo sapiens	Oxford Nanopore	training
 SRR23347361	Homo sapiens	PacBio	training
 DRR228524	Homo sapiens	Oxford Nanopore	training
 ERR9286493	Homo sapiens	Oxford Nanopore	training

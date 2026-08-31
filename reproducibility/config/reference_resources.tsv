@@ -1,0 +1,10 @@
+resource	role	public_url	note
+GRCh38.p13 / hg38	primary human reference	https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/	Genome and NCBI RefSeq transcript models are detailed in Supplementary Table 6.
+hg38 NCBI RefSeq GTF	primary human annotation	https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/genes/hg38.ncbiRefSeq.gtf.gz	
+GRCm39 / mm39	primary mouse reference	https://hgdownload.soe.ucsc.edu/goldenPath/mm39/bigZips/	
+mm39 NCBI RefSeq GTF	primary mouse annotation	https://hgdownload.soe.ucsc.edu/goldenPath/mm39/bigZips/genes/mm39.ncbiRefSeq.gtf.gz	
+TAIR10	primary Arabidopsis reference	https://www.arabidopsis.org/download/list?dir=Genes/TAIR10_genome_release	
+GCF_000001735.4	Arabidopsis reference and annotation	https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000001735.4/	
+GENCODE release 50	alternative human annotation	https://www.gencodegenes.org/human/release_50.html	
+GENCODE release M39	alternative mouse annotation	https://www.gencodegenes.org/mouse/release_M39.html	
+SIRV benchmark record	SIRV reference and benchmark alignments	https://zenodo.org/records/7611877	

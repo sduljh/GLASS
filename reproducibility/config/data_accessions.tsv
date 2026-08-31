@@ -1,0 +1,22 @@
+accession	species	platform	role_or_experiment	public_url	audit_note
+SRR25180684	Homo sapiens	PacBio	training	https://www.ncbi.nlm.nih.gov/sra/?term=SRR25180684	
+ERR4706159	Homo sapiens	Oxford Nanopore MinION	training	https://www.ebi.ac.uk/ena/browser/view/ERR4706159	ENA reports OXFORD_NANOPORE / MinION.
+SRR23347361	Homo sapiens	PacBio	training	https://www.ncbi.nlm.nih.gov/sra/?term=SRR23347361	
+DRR228524	Homo sapiens	Oxford Nanopore	training	https://www.ncbi.nlm.nih.gov/sra/?term=DRR228524	
+ERR9286493	Homo sapiens	Oxford Nanopore	training	https://www.ncbi.nlm.nih.gov/sra/?term=ERR9286493	
+SRR1163657	Homo sapiens	PacBio	validation	https://www.ncbi.nlm.nih.gov/sra/?term=SRR1163657	
+SRR23513619	Homo sapiens	Oxford Nanopore	real-data test; matched short-read analysis	https://www.ncbi.nlm.nih.gov/sra/?term=SRR23513619	
+ERR6053080	Homo sapiens	Oxford Nanopore	real-data test	https://www.ncbi.nlm.nih.gov/sra/?term=ERR6053080	
+SRR20637410	Homo sapiens	Oxford Nanopore	real-data test	https://www.ncbi.nlm.nih.gov/sra/?term=SRR20637410	
+SRR30692516	Homo sapiens	Oxford Nanopore	real-data test	https://www.ncbi.nlm.nih.gov/sra/?term=SRR30692516	
+SRR30786404	Homo sapiens	Oxford Nanopore	real-data test	https://www.ncbi.nlm.nih.gov/sra/?term=SRR30786404	
+SRR26545106	Mus musculus	Oxford Nanopore	real-data test	https://www.ncbi.nlm.nih.gov/sra/?term=SRR26545106	
+SRR17253008	Mus musculus	Oxford Nanopore	real-data test	https://www.ncbi.nlm.nih.gov/sra/?term=SRR17253008	
+SRR30692520	Mus musculus	Oxford Nanopore	real-data test	https://www.ncbi.nlm.nih.gov/sra/?term=SRR30692520	
+SRR28341944	Arabidopsis thaliana	Oxford Nanopore	real-data test	https://www.ncbi.nlm.nih.gov/sra/?term=SRR28341944	
+DRR424742	Arabidopsis thaliana	Oxford Nanopore	real-data test	https://www.ncbi.nlm.nih.gov/sra/?term=DRR424742	
+ERR15909904	Homo sapiens	PacBio	additional platform robustness	https://www.ncbi.nlm.nih.gov/sra/?term=ERR15909904	Missing from current main-manuscript Table 2.
+SRR38881077	Homo sapiens	PacBio	additional platform robustness	https://www.ncbi.nlm.nih.gov/sra/?term=SRR38881077	Missing from current main-manuscript Table 2.
+SRR4235527	Homo sapiens	Illumina	matched short-read support for SRR23513619	https://www.ncbi.nlm.nih.gov/sra/?term=SRR4235527	Missing from current main-manuscript Table 2.
+SRR22522147	Homo sapiens	PacBio	downsampling	https://www.ncbi.nlm.nih.gov/sra/?term=SRR22522147	
+SRR14286063	Homo sapiens	Oxford Nanopore	downsampling	https://www.ncbi.nlm.nih.gov/sra/?term=SRR14286063	

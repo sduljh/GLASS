@@ -9,3 +9,8 @@ benchmarks:
 - `annotation_withholding/`: controlled annotation-withholding summary.
 - `annotated_junction_guidance/`: guided-alignment metrics, gffcompare summaries,
   and collector outputs.
+- `matched_single_intron/`: removal-budget-matched single-intron validation.
+- `matched_multi_intron/`: exact-intron-count-matched multi-intron validation,
+  compact summaries and audit metadata.
+- `assembly_ablation_all10/`: four-condition assembly-ablation results for ten
+  datasets and StringTie2, IsoQuant and Bambu.

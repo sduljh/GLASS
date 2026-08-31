@@ -13,10 +13,18 @@ configuration templates, and compact result tables for evaluating GLASS.
 - `results/`: compact machine-readable benchmark outputs.
 - `docs/`: benchmark index, software notes, and provenance details.
 
+The revision-specific matched-budget and assembly-ablation analyses are under
+`benchmark_workflows/matched_single_intron/`,
+`benchmark_workflows/matched_multi_intron/`, and
+`benchmark_workflows/assembly_ablation/`; their complete compact outputs are in
+the correspondingly named `results/` directories.
+
 ## Reproducibility scope
 
-Raw FASTQ/BAM files and large assembler outputs are not redistributed. Public SRA
-accessions and reference-resource links are listed in `config/`. Each workflow
+Raw SRA reads and large assembler outputs are not duplicated here. Public SRA
+accessions and reference-resource links are listed in `config/`; the
+study-generated Trans-NanoSim reads, source-isoform truth and aligned BAM are
+deposited separately in Zenodo. Each workflow
 accepts paths through command-line arguments, manifests, or environment variables.
 Shell entry points can be run directly or wrapped by any scheduler or workflow
 engine.
@@ -47,3 +55,6 @@ This repository does not contain passwords, private keys, host-specific transfer
 scripts, raw human sequencing reads, or multi-gigabyte DGL/BAM/GTF intermediates.
 All numerical results included here originated from the study data and executed
 analyses; no synthetic replacement results are supplied.
+
+Study-generated data and machine-readable benchmark results are released under
+CC BY 4.0. GLASS software and workflow code remain under the MIT License.

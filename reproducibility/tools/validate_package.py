@@ -18,8 +18,14 @@ REQUIRED = (
     "benchmark_workflows/removed_set_overlap/overlap_removed_reads_junctions.py",
     "benchmark_workflows/annotation_withholding/annotation_withholding_stress_test.py",
     "benchmark_workflows/annotated_junction_guidance/run_pipeline.sh",
+    "benchmark_workflows/matched_single_intron/matched_single_intron_validation.py",
+    "benchmark_workflows/matched_multi_intron/matched_multi_intron_validation.py",
+    "benchmark_workflows/assembly_ablation/scripts/prepare_ablation_bams.py",
     "results/sqanti3/sqanti3_structural_classification.tsv",
     "results/annotated_junction_guidance/annotated_junction_guidance_metrics.tsv",
+    "results/matched_single_intron/matched_budget_single_intron_detailed.tsv",
+    "results/matched_multi_intron/matched_budget_multi_intron_detailed.tsv",
+    "results/assembly_ablation_all10/assembly_ablation_metrics_public.tsv",
 )
 SECRET_PATTERNS = (
     re.compile(r"BEGIN (?:RSA |OPENSSH )?PRIVATE KEY"),
@@ -46,7 +52,7 @@ def main() -> None:
         except SyntaxError as exc:
             errors.append(f"Python syntax error in {path.relative_to(ROOT)}: {exc}")
 
-    text_suffixes = {".py", ".sh", ".md", ".tsv", ".csv", ".R", ".yml"}
+    text_suffixes = {".py", ".sh", ".md", ".tsv", ".csv", ".R", ".yml", ".json", ".cff", ".txt"}
     for path in ROOT.rglob("*"):
         if not path.is_file() or path.suffix not in text_suffixes:
             continue
@@ -60,6 +66,13 @@ def main() -> None:
         ROOT / "results/removed_set_overlap/removed_set_pairwise_overlap.tsv": 160,
         ROOT / "results/annotation_withholding/annotation_withholding_summary.tsv": 2,
         ROOT / "results/annotated_junction_guidance/annotated_junction_guidance_metrics.tsv": 64,
+        ROOT / "results/matched_single_intron/matched_budget_single_intron_detailed.tsv": 24,
+        ROOT / "results/matched_multi_intron/matched_budget_multi_intron_detailed.tsv": 72,
+        ROOT / "results/matched_multi_intron/matched_budget_multi_intron_summary.tsv": 24,
+        ROOT / "results/assembly_ablation_all10/assembly_ablation_metrics_public.tsv": 120,
+        ROOT / "results/assembly_ablation_all10/assembly_ablation_deltas.tsv": 300,
+        ROOT / "results/assembly_ablation_all10/primary_pair_contrasts.tsv": 120,
+        ROOT / "results/assembly_ablation_all10/dataset_component_summary.tsv": 40,
     }
     for path, expected in expected_rows.items():
         if path.is_file() and tsv_rows(path) != expected:

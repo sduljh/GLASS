@@ -1,0 +1,11 @@
+dataset_id	mode	raw_bam	glass_bam	ref_gtf	genome_fasta	data_type	bambu_env
+ERR6053080	human	/path/to/ERR6053080.raw.bam	/path/to/ERR6053080.glass.bam	/path/to/human.annotation.gtf	/path/to/human.genome.fa	nanopore	bambu_env
+SRR20637410	human	/path/to/SRR20637410.raw.bam	/path/to/SRR20637410.glass.bam	/path/to/human.annotation.gtf	/path/to/human.genome.fa	nanopore	bambu_env
+SRR23513619	human	/path/to/SRR23513619.raw.bam	/path/to/SRR23513619.glass.bam	/path/to/human.annotation.gtf	/path/to/human.genome.fa	nanopore	bambu_env
+SRR30692516	human	/path/to/SRR30692516.raw.bam	/path/to/SRR30692516.glass.bam	/path/to/human.annotation.gtf	/path/to/human.genome.fa	nanopore	bambu_env
+SRR30786404	human	/path/to/SRR30786404.raw.bam	/path/to/SRR30786404.glass.bam	/path/to/human.annotation.gtf	/path/to/human.genome.fa	nanopore	bambu_env
+SRR17253008	mouse	/path/to/SRR17253008.raw.bam	/path/to/SRR17253008.glass.bam	/path/to/mouse.annotation.gtf	/path/to/mouse.genome.fa	nanopore	bambu_env
+SRR26545106	mouse	/path/to/SRR26545106.raw.bam	/path/to/SRR26545106.glass.bam	/path/to/mouse.annotation.gtf	/path/to/mouse.genome.fa	nanopore	bambu_env
+SRR30692520	mouse	/path/to/SRR30692520.raw.bam	/path/to/SRR30692520.glass.bam	/path/to/mouse.annotation.gtf	/path/to/mouse.genome.fa	nanopore	bambu_env
+DRR424742	arabidopsis	/path/to/DRR424742.raw.bam	/path/to/DRR424742.glass.bam	/path/to/arabidopsis.annotation.gtf	/path/to/arabidopsis.genome.fa	nanopore	bambu_env
+SRR28341944	arabidopsis	/path/to/SRR28341944.raw.bam	/path/to/SRR28341944.glass.bam	/path/to/arabidopsis.annotation.gtf	/path/to/arabidopsis.genome.fa	nanopore	bambu_env

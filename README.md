@@ -11,9 +11,14 @@ results are available in [`reproducibility/`](reproducibility/). The package
 includes model comparisons, 2passtools and minisplice integration, short-read
 junction support, SQANTI3 classification, removed-set overlap,
 annotation-withholding, single-intron baseline, and annotated-junction-guidance
-analyses. See the
+analyses, together with matched-budget single- and multi-intron validation and a
+ten-dataset assembly ablation. See the
 [`benchmark index`](reproducibility/docs/BENCHMARK_INDEX.md) for the complete
 layout.
+
+The software is licensed under the MIT License. Study-generated data and compact
+benchmark results are licensed under CC BY 4.0; see
+[`DATA_LICENSE.txt`](DATA_LICENSE.txt).
 
 ## Prerequisites
 
